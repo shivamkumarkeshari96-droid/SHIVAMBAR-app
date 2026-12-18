@@ -11,6 +11,7 @@ Get the latest APK from [GitHub Releases](https://github.com/shivamkumarkeshari9
 - Weather information
 - Clock and calendar
 - Weather-related alerts
+- GET CLOTHING OUTFIT SUGGESTION ACCORDING TO DAILY 🌡️ ☁️ WEATHER 
 
 ## Install
 
